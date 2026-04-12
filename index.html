@@ -7,7 +7,7 @@
 </head>
 <body style="text-align: center; display: flex; padding: 0; border: 0; margin: 0; overflow: hidden; justify-content: center; align-items: center; width: 100vw; height: 100vh; ">
     <canvas id="unity-canvas" width="600" height="900" tabindex="-1"
-            style="background: #231F20; object-fit: contain; width: auto !important; height: auto !important; max-width: 100%; max-height: 100%; aspect-ratio: 540 / 960;">
+            style="background: #231F20; object-fit: contain; width:auto !important; height: auto !important; max-width: 100%; max-height: 100%; object-fit: contain;">
     </canvas>
     <script src="Build/build_web.loader.js"></script>
     <script>
@@ -19,8 +19,8 @@
             document.getElementsByTagName('head')[0].appendChild(meta);
 
             var canvas = document.querySelector("#unity-canvas");
-            canvas.style.width = "100%";
-            canvas.style.height = "100%";
+            /*canvas.style.width = "100%";
+            canvas.style.height = "100%";*/
             canvas.style.position = "fixed";
 
             document.body.style.textAlign = "left";
