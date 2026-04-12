@@ -11,17 +11,19 @@
             width: 100%;
             height: 100%;
             overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
-
         #unity-canvas {
-            width: 100vw !important;
-            height: 100vh !important;
-            object-fit: contain !important;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
         }
     </style>
 </head>
 <body>
-    <canvas id="unity-canvas" width="600" height="960" tabindex="-1"></canvas>
+    <canvas id="unity-canvas" tabindex="-1"></canvas>
 
     <script src="Build/build_web.loader.js"></script>
     <script>
@@ -40,6 +42,8 @@
             companyName: "hicaeru",
             productName: "猫伸ばし",
             productVersion: "0.1.0",
+            matchWebGLToCanvasSize: false,
+
         }).then((unityInstance) => {
         }).catch((message) => {
             alert(message);
